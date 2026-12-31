@@ -1,4 +1,3 @@
-# PixelmonFusion 
 # Pixelmon Fusion
 
 Custom Pokémon models and textures for the Fusion Workshop Pixelmon server.
